@@ -1,0 +1,17 @@
+Letakkan file logo dan gambar produk di folder ini.
+
+Logo yang digunakan website:
+- logo brem.png
+
+Nama file foto produk (PNG) yang dibaca otomatis oleh katalog, detail produk, dan slideshow Tentang Kami:
+- kemasan-1.png
+- kemasan-polos.png
+- kemasan-3-special.png
+- kemasan-2-sablon.png
+- kemasan-4-jumbo.png
+- kemasan-5-exclusive.png
+- kemasan-tenteng.png
+- kemasan-toples-kecil.png
+- kemasan-toples-besar.png
+
+Nama file mengikuti slug produk (huruf kecil, gunakan tanda hubung, tanpa spasi). Gambar akan ditampilkan utuh tanpa dipotong.
